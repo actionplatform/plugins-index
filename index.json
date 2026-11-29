@@ -7,8 +7,8 @@
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-aws-lambda",
       "pypi": "apx-aws-lambda",
-      "latest": "1.3.1",
-      "min_core": "0.32",
+      "latest": "1.5.1",
+      "min_core": "0.46",
       "needs": [
         "tool: aws, sam (bundled as Python packages when not on PATH)",
         "env: AWS_REGION; credentials from role_arn (the connected account's deploy role, OIDC, no keys) or the AWS CLI chain (SSO, profile, instance role)",
@@ -27,8 +27,8 @@
       "verified": false,
       "repo": "https://github.com/actionplatform/apx-dokploy",
       "pypi": "apx-dokploy",
-      "latest": "0.6.0",
-      "min_core": "0.33",
+      "latest": "0.7.0",
+      "min_core": "0.46",
       "needs": [
         "env: DOKPLOY_URL, DOKPLOY_API_KEY on a machine (the plugin's url and api_key options on the platform); AP_DOKPLOY_REGISTRY_USERNAME and AP_DOKPLOY_REGISTRY_PASSWORD for a private image",
         "net: the Dokploy instance's url; the image registry (ghcr.io by default)"
