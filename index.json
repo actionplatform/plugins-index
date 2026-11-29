@@ -1,13 +1,33 @@
 {
   "plugins": [
     {
+      "name": "aws-amplify",
+      "description": "Deploy a static build to AWS Amplify Hosting: the overlay's amplify.yml built on the platform and published as a manual deployment, one branch per scope; the account connected by the apx-aws-lambda connect stack, no keys; readiness checks before a deploy; rollback rebuilds the previous version from its tag",
+      "author": "actionplatform",
+      "verified": true,
+      "repo": "https://github.com/actionplatform/apx-aws-amplify",
+      "pypi": "apx-aws-amplify",
+      "latest": "1.0.0",
+      "min_core": "0.53",
+      "needs": [
+        "tool: aws (bundled as a Python package when not on PATH), and what amplify.yml's commands run (node, npm)",
+        "env: AWS_REGION; credentials from role_arn (the connected account's deploy role, OIDC, no keys) or the AWS CLI chain",
+        "net: *.amazonaws.com, *.amplifyapp.com"
+      ],
+      "tags": [
+        "cloud",
+        "aws",
+        "amplify"
+      ]
+    },
+    {
       "name": "aws-lambda",
       "description": "Deploy to AWS Lambda with SAM behind the Lambda Web Adapter \u2014 one overlay for every language, built by ap-build; credentials from the connected account's deploy role, no keys; readiness checks before a deploy; CloudFormation stacks and functions as tools",
       "author": "actionplatform",
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-aws-lambda",
       "pypi": "apx-aws-lambda",
-      "latest": "1.7.1",
+      "latest": "1.9.0",
       "min_core": "0.46",
       "needs": [
         "tool: aws, sam (bundled as Python packages when not on PATH)",
@@ -47,7 +67,7 @@
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-example",
       "pypi": "apx-example",
-      "latest": "0.3.0",
+      "latest": "0.3.1",
       "min_core": "0.32",
       "needs": [
         "nothing outside this machine"
@@ -83,7 +103,7 @@
       "verified": false,
       "repo": "https://github.com/actionplatform/apx-sentry",
       "pypi": "apx-sentry",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "min_core": "0.33",
       "needs": [
         "env: AP_SENTRY_ORG, AP_SENTRY_TOKEN, AP_SENTRY_URL on a machine (the plugin's options on the platform)",

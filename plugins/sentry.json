@@ -5,7 +5,7 @@
   "verified": false,
   "repo": "https://github.com/actionplatform/apx-sentry",
   "pypi": "apx-sentry",
-  "latest": "0.2.0",
+  "latest": "0.2.1",
   "min_core": "0.33",
   "needs": [
     "env: AP_SENTRY_ORG, AP_SENTRY_TOKEN, AP_SENTRY_URL on a machine (the plugin's options on the platform)",
