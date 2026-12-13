@@ -2,13 +2,13 @@
   "plugins": [
     {
       "name": "aws-amplify",
-      "description": "Deploy a static build to AWS Amplify Hosting: the overlay's amplify.yml built on the platform and published as a manual deployment, one branch per scope; the account connected by the apx-aws-lambda connect stack, no keys; readiness checks before a deploy; rollback rebuilds the previous version from its tag",
+      "description": "Deploy a static build to AWS Amplify Hosting: the overlay's amplify.yml built on the platform and published as a manual deployment, one branch per scope; the account connected by the aws-lambda connect stack, no keys; readiness checks before a deploy; rollback rebuilds the previous version from its tag",
       "author": "actionplatform",
       "verified": true,
-      "repo": "https://github.com/actionplatform/apx-aws-amplify",
-      "pypi": "apx-aws-amplify",
-      "latest": "1.1.1",
-      "min_core": "0.53",
+      "repo": "https://github.com/actionplatform/apx-aws",
+      "pypi": "apx-aws",
+      "latest": "1.0.0",
+      "min_core": "0.88",
       "needs": [
         "tool: aws (bundled as a Python package when not on PATH), and what amplify.yml's commands run (node, npm)",
         "env: AWS_REGION; credentials from role_arn (the connected account's deploy role, OIDC, no keys) or the AWS CLI chain",
@@ -25,10 +25,10 @@
       "description": "Deploy to AWS Lambda with SAM behind the Lambda Web Adapter \u2014 one overlay for every language, built by ap-build; credentials from the connected account's deploy role, no keys; readiness checks before a deploy; CloudFormation stacks and functions as tools",
       "author": "actionplatform",
       "verified": true,
-      "repo": "https://github.com/actionplatform/apx-aws-lambda",
-      "pypi": "apx-aws-lambda",
-      "latest": "1.13.0",
-      "min_core": "0.46",
+      "repo": "https://github.com/actionplatform/apx-aws",
+      "pypi": "apx-aws",
+      "latest": "1.0.0",
+      "min_core": "0.88",
       "needs": [
         "tool: aws, sam (bundled as Python packages when not on PATH)",
         "env: AWS_REGION; credentials from role_arn (the connected account's deploy role, OIDC, no keys) or the AWS CLI chain (SSO, profile, instance role)",
@@ -38,6 +38,25 @@
         "cloud",
         "aws",
         "lambda"
+      ]
+    },
+    {
+      "name": "aws-ssm",
+      "description": "Secrets backend on AWS Systems Manager Parameter Store: secrets under /action-platform/* read and written with the connected account's role, OIDC, no keys; connection test and the CloudFormation connect stack",
+      "author": "actionplatform",
+      "verified": true,
+      "repo": "https://github.com/actionplatform/apx-aws",
+      "pypi": "apx-aws",
+      "latest": "1.0.0",
+      "min_core": "0.88",
+      "needs": [
+        "env: AWS_REGION; credentials from the connected account's role (OIDC, no keys)",
+        "net: *.amazonaws.com"
+      ],
+      "tags": [
+        "secrets",
+        "aws",
+        "ssm"
       ]
     },
     {
