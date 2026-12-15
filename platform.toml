@@ -1,0 +1,13 @@
+[project]
+name = "plugins-index"
+type = "empty"
+ci = "github"
+language = "python"
+
+[source_host]
+kind = "github"
+repo = "actionplatform/plugins-index"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
