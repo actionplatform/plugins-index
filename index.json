@@ -7,7 +7,7 @@
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-aws",
       "pypi": "apx-aws",
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "min_core": "0.88",
       "needs": [
         "tool: aws (bundled as a Python package when not on PATH), and what amplify.yml's commands run (node, npm)",
@@ -27,7 +27,7 @@
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-aws",
       "pypi": "apx-aws",
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "min_core": "0.88",
       "needs": [
         "tool: aws, sam (bundled as Python packages when not on PATH)",
@@ -47,7 +47,7 @@
       "verified": true,
       "repo": "https://github.com/actionplatform/apx-aws",
       "pypi": "apx-aws",
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "min_core": "0.88",
       "needs": [
         "env: AWS_REGION; credentials from the connected account's role (OIDC, no keys)",
