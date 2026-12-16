@@ -13,6 +13,6 @@ strategy = "semver"
 changelog = "conventional"
 
 [[scopes]]
-name = "prod"
+name = "static-production"
 kind = "static"
-criticality = "high"
+criticality = "medium"
