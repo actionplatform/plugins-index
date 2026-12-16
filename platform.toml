@@ -11,3 +11,8 @@ repo = "actionplatform/plugins-index"
 [release]
 strategy = "semver"
 changelog = "conventional"
+
+[[scopes]]
+name = "prod"
+kind = "static"
+criticality = "high"
